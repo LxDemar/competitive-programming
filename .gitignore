@@ -1,0 +1,29 @@
+# Revisión local y configuración privada
+/PENDIENTES.md
+.env
+.env.*
+*.pem
+*.key
+
+# Compilación y cachés
+/build/
+/dist/
+/target/
+node_modules/
+__pycache__/
+*.py[cod]
+*.class
+*.jar
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# Editores y temporales
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
